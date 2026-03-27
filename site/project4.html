@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфолио — Проект №4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@400;500;700;800;900&family=Inter:wght@200;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="project-detail-page project-detail-page--project4">
+  <a class="floating-top" href="#top" aria-label="Наверх">
+    <img class="floating-top__img floating-top__img--light" src="assets/scroll-top-black.png" alt="" aria-hidden="true">
+    <img class="floating-top__img floating-top__img--dark" src="assets/scroll-top-white.png" alt="" aria-hidden="true">
+  </a>
+
+  <div class="page" id="top">
+    <header class="site-header">
+      <div class="site-shell header-inner">
+        <div class="header-year">2026</div>
+        <nav class="header-nav">
+          <a href="index.html">Главная</a>
+          <a href="about.html">Обо мне</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="project-detail-main">
+      <section class="project-detail-hero">
+        <img class="project-detail-wave" src="assets/project2-wave.png" alt="" aria-hidden="true">
+        <div class="site-shell project-detail-shell">
+          <div class="project-detail-top reveal-on-scroll is-revealed">
+            <a class="project-detail-back-link" href="index.html" aria-label="Назад на главную">
+              <img src="assets/project-detail-back.png" alt="" aria-hidden="true">
+            </a>
+          </div>
+
+          <div class="project-detail-head reveal-on-scroll is-revealed">
+            <h1 class="project-detail-title">ПРОЕКТ № 4</h1>
+            <p class="project-detail-subtitle">Разработка рекламных материалов для робота “Сонни”</p>
+            <a class="project-detail-more" href="#" target="_blank" rel="noopener noreferrer">Подробнее <img src="assets/project-detail-link-arrow.png" alt="" aria-hidden="true"></a>
+          </div>
+
+          <div id="project4-info" class="project-detail-copy reveal-on-scroll">
+            <article class="project-detail-col">
+              <h2>О проекте</h2>
+              <p>
+                «Сонни» — это умный робот-помощник, созданный для того, чтобы улучшать качество сна. Он сочетает в себе функции ночника, генератора белого шума, ароматерапии и трекера сна. Продукт новый, поэтому перед запуском стояла задача познакомить потенциальных покупателей с его возможностями, вызвать доверие и желание попробовать.
+              </p>
+              <p style="margin-top:24px;">
+                Целевая аудитория — люди, которые испытывают трудности с засыпанием, следят за своим здоровьем, интересуются технологиями для дома. Важно было донести, что Сонни — не просто гаджет, а настоящий помощник, который создаёт атмосферу уюта и спокойствия.
+              </p>
+            </article>
+
+            <article class="project-detail-col project-detail-col--goals">
+              <h2>Цели бренда</h2>
+              <ul>
+                <li>Рассказать о новом продукте и объяснить, чем он полезен;</li>
+                <li>Привлечь внимание людей, которые ищут решение проблем со сном;</li>
+                <li>Сформировать доверие к устройству — показать, что это не просто гаджет, а реальный помощник;</li>
+                <li>Выделиться среди других товаров для сна за счёт визуального образа и понятных сообщений;</li>
+                <li>Заинтересовать так, чтобы захотелось узнать больше и в итоге купить;</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="project-detail-gallery project-detail-gallery--sonny reveal-on-scroll" aria-label="Галерея проекта Сонни">
+            <figure class="project-detail-card project-detail-card--poster"><img src="assets/project4-detail-1.png" alt="Первый постер проекта Сонни"></figure>
+            <figure class="project-detail-card project-detail-card--poster"><img src="assets/project4-detail-2.png" alt="Второй постер проекта Сонни"></figure>
+          </div>
+
+          <p class="project-detail-year reveal-on-scroll">Разработано 2026</p>
+        </div>
+      </section>
+    </main>
+
+    <section class="project-next reveal-on-scroll">
+      <div class="site-shell project-next-inner">
+        <a class="project-next-link" href="project5.html">
+          <div class="project-next-copy">
+            <span class="project-next-label">Следующий проект</span>
+            <span class="project-next-title">ПРОЕКТ №5</span>
+          </div>
+          <div class="project-next-thumb"><img src="assets/project5-detail-1.png" alt="Миниатюра следующего проекта"></div>
+        </a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="site-shell footer-inner">
+        <div class="footer-contacts">
+          <p>Почта: aleksandravojcenko@mail.ru</p>
+          <p>Телефон: +79822659530</p>
+        </div>
+        <div class="footer-copy">
+          <p>Все права защищены.</p>
+          <p>2026</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const floatingTop = document.querySelector('.floating-top');
+    const revealItems = Array.from(document.querySelectorAll('.reveal-on-scroll'));
+    function onScroll() {
+      const visible = window.scrollY > 220;
+      floatingTop.classList.toggle('is-visible', visible);
+      floatingTop.classList.remove('is-on-light');
+    }
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+      revealItems.forEach((item, index) => {
+        if (!item.classList.contains('is-revealed')) {
+          item.style.transitionDelay = `${Math.min(index % 3, 2) * 70}ms`;
+          observer.observe(item);
+        }
+      });
+    } else {
+      revealItems.forEach(item => item.classList.add('is-revealed'));
+    }
+
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+  </script>
+</body>
+</html>
