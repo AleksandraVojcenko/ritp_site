@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфолио — Проект №1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@400;500;700;800;900&family=Inter:wght@200;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="project-detail-page">
+  <a class="floating-top" href="#top" aria-label="Наверх">
+    <img class="floating-top__img floating-top__img--light" src="assets/scroll-top-black.png" alt="" aria-hidden="true">
+    <img class="floating-top__img floating-top__img--dark" src="assets/scroll-top-white.png" alt="" aria-hidden="true">
+  </a>
+
+  <div class="page" id="top">
+    <header class="site-header">
+      <div class="site-shell header-inner">
+        <div class="header-year">2026</div>
+        <nav class="header-nav">
+          <a href="index.html">Главная</a>
+          <a href="about.html">Обо мне</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="project-detail-main">
+      <section class="project-detail-hero">
+        <img class="project-detail-wave" src="assets/project3-wave.png" alt="" aria-hidden="true">
+        <div class="site-shell project-detail-shell">
+          <div class="project-detail-top reveal-on-scroll is-revealed">
+            <a class="project-detail-back-link" href="index.html" aria-label="Назад на главную">
+              <img src="assets/project-detail-back.png" alt="" aria-hidden="true">
+            </a>
+          </div>
+
+          <div class="project-detail-head reveal-on-scroll is-revealed">
+            <h1 class="project-detail-title">ПРОЕКТ № 3</h1>
+            <p class="project-detail-subtitle">Разработка логотипа для пекарни “Сахарок”</p>
+            <a class="project-detail-more" href="#project3-info">Подробнее <img src="assets/project-detail-link-arrow.png" alt="" aria-hidden="true"></a>
+          </div>
+
+          <div id="project3-info" class="project-detail-copy reveal-on-scroll">
+            <article class="project-detail-col">
+              <h2>О проекте</h2>
+              <p>
+                Пекарня «Сахарок» — место, где пекут домашние пирожки, булочки и печенье по бабушкиным рецептам. Владельцы хотели, чтобы визуал передавал тепло, уют и вызывал аппетит. Целевая аудитория — те, кто любит простую вкусную выпечку, ценит душевность и ностальгические нотки.
+              </p>
+              <p style="margin-top:24px;">Основная задача была — сделать логотип и базовую айдентику, которые будут работать на фасаде, в упаковке и соцсетях.</p>
+            </article>
+
+            <article class="project-detail-col project-detail-col--goals">
+              <h2>Цели бренда</h2>
+              <ul>
+                <li>Формирование имиджа «Северной ягоды» как ключевого культурного бренда Норильска и Таймыра;</li>
+                <li>Привлечение туристов и популяризация уникального северного стиля жизни через творческие и образовательные активности;</li>
+                <li>Привлечение внимания к экологическим вопросам и особенностям тундровой зоны через проведение ярких и доступных для всех жителей мероприятий.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="project-detail-gallery reveal-on-scroll">
+            <button class="project-detail-nav project-detail-nav--prev" type="button" aria-label="Предыдущее изображение">
+              <img src="assets/project-detail-prev.png" alt="" aria-hidden="true">
+            </button>
+
+            <div class="project-detail-gallery-grid" aria-live="polite">
+              <figure class="project-detail-card"><img id="project3-gallery-left" src="assets/project3-1.png" alt="Первый макет проекта Сахарок"></figure>
+              <figure class="project-detail-card"><img id="project3-gallery-right" src="assets/project3-2.png" alt="Второй макет проекта Сахарок"></figure>
+            </div>
+
+            <button class="project-detail-nav project-detail-nav--next" type="button" aria-label="Следующее изображение">
+              <img src="assets/project-detail-next.png" alt="" aria-hidden="true">
+            </button>
+          </div>
+
+          <p class="project-detail-year reveal-on-scroll">Разработано 2025</p>
+        </div>
+      </section>
+    </main>
+
+    <section class="project-next reveal-on-scroll">
+      <div class="site-shell project-next-inner">
+        <a class="project-next-link" href="project4.html">
+          <div class="project-next-copy">
+            <span class="project-next-label">Следующий проект</span>
+            <span class="project-next-title">ПРОЕКТ №4</span>
+          </div>
+          <div class="project-next-thumb"><img src="assets/project4-detail-1.png" alt="Миниатюра следующего проекта"></div>
+        </a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="site-shell footer-inner">
+        <div class="footer-contacts">
+          <p>Почта: aleksandravojcenko@mail.ru</p>
+          <p>Телефон: +79822659530</p>
+        </div>
+        <div class="footer-copy">
+          <p>Все права защищены.</p>
+          <p>2026</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const floatingTop = document.querySelector('.floating-top');
+    const revealItems = Array.from(document.querySelectorAll('.reveal-on-scroll'));
+    const galleryImages = [
+      { src: 'assets/project3-1.png', alt: 'Первый макет проекта Сахарок' },
+      { src: 'assets/project3-2.png', alt: 'Второй макет проекта Сахарок' },
+      { src: 'assets/project3-3.png', alt: 'Третий макет проекта Сахарок' }
+    ];
+    const galleryLeft = document.getElementById('project3-gallery-left');
+    const galleryRight = document.getElementById('project3-gallery-right');
+    const prevButton = document.querySelector('.project-detail-nav--prev');
+    const nextButton = document.querySelector('.project-detail-nav--next');
+    let galleryIndex = 0;
+
+    let isAnimatingGallery = false;
+
+    function renderGallery() {
+      const left = galleryImages[galleryIndex % galleryImages.length];
+      const right = galleryImages[(galleryIndex + 1) % galleryImages.length];
+      galleryLeft.src = left.src;
+      galleryLeft.alt = left.alt;
+      galleryRight.src = right.src;
+      galleryRight.alt = right.alt;
+    }
+
+    function animateGallery(direction) {
+      if (isAnimatingGallery) return;
+      isAnimatingGallery = true;
+      galleryLeft.classList.add('is-fading-out');
+      galleryRight.classList.add('is-fading-out');
+
+      window.setTimeout(() => {
+        galleryIndex = (galleryIndex + direction + galleryImages.length) % galleryImages.length;
+        renderGallery();
+        requestAnimationFrame(() => {
+          galleryLeft.classList.remove('is-fading-out');
+          galleryRight.classList.remove('is-fading-out');
+        });
+        window.setTimeout(() => {
+          isAnimatingGallery = false;
+        }, 220);
+      }, 170);
+    }
+
+    prevButton?.addEventListener('click', () => {
+      animateGallery(-1);
+    });
+
+    nextButton?.addEventListener('click', () => {
+      animateGallery(1);
+    });
+
+    function onScroll() {
+      const visible = window.scrollY > 220;
+      floatingTop.classList.toggle('is-visible', visible);
+      floatingTop.classList.remove('is-on-light');
+    }
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+
+      revealItems.forEach((item, index) => {
+        if (!item.classList.contains('is-revealed')) {
+          item.style.transitionDelay = `${Math.min(index % 3, 2) * 70}ms`;
+          observer.observe(item);
+        }
+      });
+    } else {
+      revealItems.forEach(item => item.classList.add('is-revealed'));
+    }
+
+    renderGallery();
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+  </script>
+</body>
+</html>
