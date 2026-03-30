@@ -236,6 +236,7 @@ img { display: block; max-width: 100%; }
   height: 750px;
 }
 .project-image {
+  display: block;
   overflow: hidden;
   background: #242424;
 }
@@ -407,38 +408,23 @@ img { display: block; max-width: 100%; }
   line-height: .9;
   font-weight: 700;
 }
-.project-next-thumb {
-  position: relative;
-  width: 88px;
-  height: 88px;
-  flex: 0 0 88px;
-  overflow: hidden;
-  border: 1px solid rgba(255,255,255,.45);
-  background: rgba(255,255,255,.04);
-}
-.project-next-thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform .25s ease, filter .18s ease;
-}
-.project-next-thumb::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(0,0,0,.0), rgba(0,0,0,.12));
-  pointer-events: none;
+.project-next-link img {
+  width: 36px;
+  height: 36px;
+  transition: filter .18s ease, transform .18s ease;
 }
 .project-next-link:hover {
   color: var(--accent);
   transform: translateX(4px);
 }
-.project-next-link:hover .project-next-thumb img {
-  transform: scale(1.05);
+.project-next-link:hover img {
+  filter: brightness(0) saturate(100%) invert(16%) sepia(100%) saturate(5615%) hue-rotate(358deg) brightness(80%) contrast(109%);
 }
 .project-next-link:active {
   color: var(--accent-dark);
+}
+.project-next-link:active img {
+  filter: brightness(0) saturate(100%) invert(8%) sepia(97%) saturate(5234%) hue-rotate(359deg) brightness(78%) contrast(122%);
 }
 
 @media (max-width: 1599px) {
@@ -1230,3 +1216,18 @@ img { display: block; max-width: 100%; }
   0% { opacity: .9; transform: translate(-50%, -50%) scale(1); }
   100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0.1); }
 }
+
+
+/* Teacher revisions */
+.project-pager { padding: 40px 0 0; }
+.project-pager-inner { display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:16px; }
+.project-pager-card { display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:140px; padding:22px 24px; border-radius:8px; background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02)); border:1px solid rgba(255,255,255,0.08); color:#fff; transition: transform .18s ease, border-color .18s ease, color .18s ease; }
+.project-pager-card:hover { color: var(--accent); border-color: rgba(174,0,0,.45); transform: translateY(-4px); }
+.project-pager-card:active { color: var(--accent-dark); }
+.project-pager-copy { display:flex; flex-direction:column; gap:6px; }
+.project-pager-label { font-family:"Inter",sans-serif; font-size:16px; font-weight:500; text-transform:uppercase; letter-spacing:.08em; opacity:.72; }
+.project-pager-title { font-family:"Alumni Sans",sans-serif; font-size:64px; line-height:.9; font-weight:700; }
+.project-pager-thumb { flex:0 0 128px; width:128px; height:88px; overflow:hidden; border-radius:6px; background:#111; border:1px solid rgba(255,255,255,0.08); }
+.project-pager-thumb img { width:100%; height:100%; object-fit:cover; transition: transform .25s ease; }
+.project-pager-card:hover .project-pager-thumb img { transform: scale(1.05); }
+@media (max-width:1199px){ .project-pager-inner { grid-template-columns:1fr; } .project-pager-title { font-size:48px; } }
